@@ -1,4 +1,4 @@
-# Sa-Token PHP
+# Sa-Token-php
 
 <p align="center">
 <img src="https://img.shields.io/badge/PHP-8.2%20~%208.5-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP Version">
