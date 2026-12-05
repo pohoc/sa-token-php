@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/github/license/pohoc/sa-token?style=flat-square&label=License" alt="License">
 </p>
 
-适用于 PHP 生态的轻量级权限认证框架，灵感源自 [sa-token](https://sa-token.cc)。
+适用于 PHP 生态的轻量级权限认证框架，灵感源自 [sa-token](https://sa-token.cc)
 
 > **致谢与声明**：本项目参考了 Java 生态 [dromara/sa-token](https://github.com/dromara/sa-token)（Apache-2.0）的 API 设计理念，
 > 代码为独立 PHP 实现。感谢原项目作者与社区。
