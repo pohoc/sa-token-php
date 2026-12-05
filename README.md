@@ -2,7 +2,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/PHP-8.2%20~%208.5-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP Version">
-<img src="https://img.shields.io/github/license/pohoc/sa-token?style=flat-square&label=License" alt="License">
+<img src="https://img.shields.io/github/license/sa-tokens/sa-token-php?style=flat-square&label=License" alt="License">
 </p>
 
 适用于 PHP 生态的轻量级权限认证框架，灵感源自 [sa-token](https://sa-token.cc)

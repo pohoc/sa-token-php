@@ -5,8 +5,8 @@ Thank you for your interest in contributing to `sa-token`!
 ## Development Setup
 
 ```bash
-git clone https://github.com/pohoc/sa-token.git
-cd sa-token
+git clone https://github.com/sa-tokens/sa-token-php.git
+cd sa-token-php
 composer install
 ```
 
