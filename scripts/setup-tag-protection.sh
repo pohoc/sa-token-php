@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 为 pohoc/sa-token 建立 tag 推送门禁（一次性配置，需 repo admin 权限 token）：
+# 为 sa-tokens/sa-token-php 建立 tag 推送门禁（一次性配置，需 repo admin 权限 token）：
 #   1. v* tag 指向的提交必须存在名为 "CI green gate" 且 conclusion=success 的检查
 #   2. 禁止删除/更新已存在的 v* tag（防止重指导致 Packagist 版本固化）
 #
@@ -7,7 +7,7 @@
 set -euo pipefail
 
 : "${GH_TOKEN:?需要 GH_TOKEN 环境变量（需 repo admin 权限）}"
-REPO="${REPO:-pohoc/sa-token}"
+REPO="${REPO:-sa-tokens/sa-token-php}"
 GATE_CONTEXT="${GATE_CONTEXT:-CI green gate}"
 
 payload=$(cat <<JSON

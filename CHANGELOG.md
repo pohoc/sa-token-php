@@ -133,13 +133,13 @@ _无显著变更_
 ### 新增
 - 初始提交
 
-[v0.0.1]: https://github.com/pohoc/sa-token/releases/tag/v0.0.1
-[v0.1.0]: https://github.com/pohoc/sa-token/compare/v0.0.1...v0.1.0
-[v0.1.1]: https://github.com/pohoc/sa-token/compare/v0.1.0...v0.1.1
-[v0.1.2]: https://github.com/pohoc/sa-token/compare/v0.1.1...v0.1.2
-[v0.2.0]: https://github.com/pohoc/sa-token/compare/v0.1.2...v0.2.0
-[v0.2.1]: https://github.com/pohoc/sa-token/compare/v0.2.0...v0.2.1
-[v0.2.2]: https://github.com/pohoc/sa-token/compare/v0.2.1...v0.2.2
-[v0.3.0]: https://github.com/pohoc/sa-token/compare/v0.2.2...v0.3.0
-[v0.3.1]: https://github.com/pohoc/sa-token/compare/v0.3.0...v0.3.1
-[v0.3.2]: https://github.com/pohoc/sa-token/compare/v0.3.1...v0.3.2
+[v0.0.1]: https://github.com/sa-tokens/sa-token-php/releases/tag/v0.0.1
+[v0.1.0]: https://github.com/sa-tokens/sa-token-php/compare/v0.0.1...v0.1.0
+[v0.1.1]: https://github.com/sa-tokens/sa-token-php/compare/v0.1.0...v0.1.1
+[v0.1.2]: https://github.com/sa-tokens/sa-token-php/compare/v0.1.1...v0.1.2
+[v0.2.0]: https://github.com/sa-tokens/sa-token-php/compare/v0.1.2...v0.2.0
+[v0.2.1]: https://github.com/sa-tokens/sa-token-php/compare/v0.2.0...v0.2.1
+[v0.2.2]: https://github.com/sa-tokens/sa-token-php/compare/v0.2.1...v0.2.2
+[v0.3.0]: https://github.com/sa-tokens/sa-token-php/compare/v0.2.2...v0.3.0
+[v0.3.1]: https://github.com/sa-tokens/sa-token-php/compare/v0.3.0...v0.3.1
+[v0.3.2]: https://github.com/sa-tokens/sa-token-php/compare/v0.3.1...v0.3.2

@@ -13,7 +13,7 @@
         "jwt"
     ],
     "license": "MIT",
-    "homepage": "https://github.com/pohoc/sa-token",
+    "homepage": "https://github.com/sa-tokens/sa-token-php",
     "authors": [
         {
             "name": "pohoc",
@@ -22,8 +22,8 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/pohoc/sa-token/issues",
-        "source": "https://github.com/pohoc/sa-token"
+        "issues": "https://github.com/sa-tokens/sa-token-php/issues",
+        "source": "https://github.com/sa-tokens/sa-token-php"
     },
     "require": {
         "php": "^8.2",
